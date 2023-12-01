@@ -2,8 +2,9 @@
 
 This project is developing an app to teach undergraduate students taking their first chemistry lab course about the importance of safety in the laboratory.
 
-    * [Slides for Presentation](https://cs.boisestate.edu/~scutchin/chemvr/ACS%20VR%20Presentation.pptx)
-    * [App Images and Video](https://cs.boisestate.edu/~scutchin/chemvr/media.html)
+* [Slides for Presentation](https://cs.boisestate.edu/~scutchin/chemvr/ACS%20VR%20Presentation.pptx)
+* [App Images and Video](https://cs.boisestate.edu/~scutchin/chemvr/media.html)
+
 
 ### How to Load the VR App into an Oculus Quest Device
 
