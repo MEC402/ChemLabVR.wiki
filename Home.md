@@ -12,14 +12,14 @@ At the present time the Oculus Store is placing a strict set of rules for what V
 #### Steps to Sideload your App onto the Quest headset
 You need the following resources to sideload the app onto your headset:
 
-    * The VR APK file that contains the Latest application itself.[Chemlab.apk](https://cs.boisestate.edu/~scutchin/chemvr/Chemlab_latest.apk)
-    * The Open Source Software Package [SideQuest](https://sidequestvr.com/#/download) for instaling the applictions.
-    * A Developer account on the occulus web site. [dashboard.oculus.com](https://dashboard.oculus.com/) These are free you just sign up.
-    * The Quest Headset and a USB-A to USB C cable for plugging it into your computer.
-    * A computer for performing the installation.
+* The VR APK file that contains the Latest application itself.[Chemlab.apk](https://cs.boisestate.edu/~scutchin/chemvr/Chemlab_latest.apk)
+* The Open Source Software Package [SideQuest](https://sidequestvr.com/#/download) for instaling the applictions.
+* A Developer account on the occulus web site. [dashboard.oculus.com](https://dashboard.oculus.com/) These are free you just sign up.
+* The Quest Headset and a USB-A to USB C cable for plugging it into your computer.
+* A computer for performing the installation.
 
 #### Online Tutorials
 The following are good tutorials for sideloading onto the Quest. The first one gives excellent instructions with pictures and good guidance.
 
-    * An online tutorial on sideloading can be found at this website: https://whatnerd.com/sidequest-safe-oculus-quest-sideloading-apps-guide
-    * A second tutorial on sideloading can be found at this website: https://uploadvr.com/how-to-sideload-apps-oculus-go
+* An online tutorial on sideloading can be found at this website: https://whatnerd.com/sidequest-safe-oculus-quest-sideloading-apps-guide
+* A second tutorial on sideloading can be found at this website: https://uploadvr.com/how-to-sideload-apps-oculus-go
