@@ -1,4 +1,4 @@
-Chemistry Safety Training VR App
+### Chemistry Safety Training VR App
 
 This project is developing an app to teach undergraduate students taking their first chemistry lab course about the importance of safety in the laboratory.
 
